@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monitoring DHT22</title>
+  
+  <!-- Google Charts -->
+  <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+
+  <script type="module" src="/script.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif,bold;
+      text-align: center;
+      background: #c4e80e;
+      padding: 36px;
+    }
+    h1 {
+      color: #333;
+    }
+    .card {
+      display: inline-block;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+      background: rgb(255, 255, 255);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      font-size: 24px;
+      vertical-align: top;
+    }
+    .value {  
+      font-size: 32px;
+      font-weight: bold;
+      color: #ff0000;
+    }
+    .chart-container {
+      width: 100%;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Monitoring Suhu & Kelembapan Ruangan Panel Kubikel</h1>
+  
+  <div class="card">
+    <p>Nilai Suhu</p>
+    <div class="value" id="suhu">Menunggu...</div>
+    <div id="suhu_gauge"></div>
+  </div>
+
+  <div class="card">
+    <p>Nilai Kelembapan</p>
+    <div class="value" id="kelembapan">Menunggu...</div>
+    <div id="kelembapan_gauge"></div>
+  </div>
+
+  <!-- Grafik Kurva -->
+  <div class="chart-container">
+    <h2>Grafik Suhu (°C)</h2>
+    <div id="suhu_chart" style="width:100%; height:400px;"></div>
+    
+    <h2>Grafik Kelembapan (%)</h2>
+    <div id="kelembapan_chart" style="width:100%; height:400px;"></div>
+  </div>
+
+</body>
+</html>
